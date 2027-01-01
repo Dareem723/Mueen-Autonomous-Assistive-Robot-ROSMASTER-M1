@@ -127,6 +127,11 @@ All motion commands pass through a safety layer before execution.
 - [Mecanum Drive Controller – ROS 2 Control](https://control.ros.org/humble/doc/ros2_controllers/mecanum_drive_controller/doc/userdoc.html)
 - - [Leet Robotics – Introduction to ROS 2 Course](https://www.leetrobotics.com/courses/intro-to-ros2)
 
+#### Educational Resources
+
+- [Modern Robotics – Northwestern University: Configuration Space Topology](https://modernrobotics.northwestern.edu/nu-gm-book-resource/2-3-1-configuration-space-topology/)
+- [Leet Robotics – Introduction to ROS 2 Course](https://www.leetrobotics.com/courses/intro-to-ros2)
+
 #### Research Papers
 
 - E. W. Dijkstra, "A Note on Two Problems in Connexion with Graphs," 1959. [DOI](https://doi.org/10.1007/BF01386390)
