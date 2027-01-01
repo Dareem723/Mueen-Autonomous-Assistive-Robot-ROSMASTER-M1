@@ -6,14 +6,79 @@ ROS 2-based autonomous assistive robot for Hajj and Umrah, featuring mecanum dri
 ## Human Mobility Support Using ROSMASTER M1
 
 ### 📌 Overview
+Mu'een (معين) is an autonomous assistive robot developed as an Electrical and Computer Engineering capstone project at Effat University.
+The project aims to support elderly pilgrims and individuals with mobility limitations during Hajj and Umrah.
+
+Built on the ROSMASTER M1 platform using Raspberry Pi 5 and ROS 2 Humble, the prototype integrates autonomous navigation, mecanum wheel control, sensor fusion, LiDAR-based obstacle detection, ritual tracking, and real-time web monitoring.
+
+The system was experimentally validated in a scaled arena representing Tawaf and Sa'i.
 
 ### 🎯 Problem Statement
 
+Performing Hajj and Umrah involves long walking distances, repetitive movements, and physically demanding rituals.
+
+These challenges can limit the independence of elderly pilgrims and individuals with mobility impairments.
+
+The project addresses the need for an autonomous assistive mobility system capable of following structured ritual paths, detecting obstacles, and tracking ritual progress with minimal human intervention.
+
 ### 💡 Motivation
+
+The motivation behind Mu'een is to improve accessibility and independence for pilgrims through robotics and intelligent autonomous navigation.
+
+The project combines electrical engineering, robotics, control systems, and embedded computing to address a real-world mobility challenge while supporting the accessibility goals of Saudi Vision 2030.
 
 ### 🎯 Objectives
 
+- Develop an autonomous assistive robot using ROS 2 and the ROSMASTER M1 platform.
+- Implement forward and inverse mecanum wheel kinematics for omnidirectional movement.
+- Integrate wheel encoder and IMU measurements using an Extended Kalman Filter (EKF).
+- Implement Dijkstra-based global path planning and configure MPPI for local motion control.
+- Enable LiDAR-based obstacle detection and safety monitoring.
+- Automate seven Tawaf rounds and seven Sa'i laps using a Finite State Machine (FSM).
+- Develop a web dashboard for real-time monitoring and mission control.
+- Evaluate the system through physical experiments in a scaled environment.
+
 ### 🏗️ System Architecture
+
+The system follows a modular architecture that integrates sensing,
+localization, path planning, mission management, and motion control
+within the ROS 2 Humble framework.
+
+```mermaid
+flowchart TD
+    A[Wheel Encoders] --> D[EKF Sensor Fusion]
+    B[IMU] --> D
+    C[2D LiDAR] --> E[Kaaba Detection and Localization]
+    C --> F[Obstacle Detection and Costmaps]
+
+    D --> G[Robot Pose Estimation]
+    E --> G
+
+    G --> H[Mission Manager - FSM]
+    H --> I[NavFn Global Planner - Dijkstra]
+    I --> J[MPPI Local Controller]
+    F --> I
+    F --> J
+
+    H --> K[Tawaf, Sai and Exit Controllers]
+    G --> K
+
+    J --> L[Safety Layer]
+    K --> L
+    F --> L
+
+    L --> M[Inverse Mecanum Kinematics]
+    M --> N[Motor Controller]
+    N --> O[Four Mecanum Wheels]
+
+    G --> P[Web Dashboard]
+    H --> P
+    P --> H
+```
+
+The Raspberry Pi 5 manages high-level navigation and decision-making,
+while the motor control board executes the wheel velocity commands.
+All motion commands pass through a safety layer before execution.
 
 ### 🤖 Hardware
 - ROSMASTER M1
