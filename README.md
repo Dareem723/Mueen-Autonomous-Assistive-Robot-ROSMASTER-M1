@@ -115,6 +115,7 @@ All motion commands pass through a safety layer before execution.
 - [Yahboom ROSMASTER M1 – Official GitHub Repository](https://github.com/YahboomTechnology/ROSMASTER-M1)
 - [Yahboom ROSMASTER M1 – Configuration and Operation Guide](https://www.yahboom.net/study/ROSMASTER-M1)
 - [Yahboom ROS Motor Driver Board](https://www.yahboom.net/study/ROS-Driver-Board)
+- - [Yahboom ROSMASTER M1 – Technical Tutorial](https://www.yahboom.net/study/ROSMASTER-M1/16903)
 - YDLIDAR T-MINI PLUS Datasheet
 - Raspberry Pi 5 Product Brief
 - ICM-20948 IMU Datasheet
