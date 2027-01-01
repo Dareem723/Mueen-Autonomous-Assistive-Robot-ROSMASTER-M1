@@ -1,7 +1,5 @@
-# Autonomous-navigation-assistive-Robot-ROSMASTER-M1
-Autonomous navigation and intelligent control system for an assistive robot designed to support elderly people and people with disabilities during Hajj and Umrah using ROS2 and the ROSMASTER M1 platform.
-
-
+# Mueen-Autonomous-Assistive-Robot-ROSMASTER-M1
+ROS 2-based autonomous assistive robot for Hajj and Umrah, featuring mecanum drive kinematics, sensor fusion, autonomous navigation, ritual tracking, and real-time web monitoring.
 
 
 # Autonomous Navigation of Assistive Robots
@@ -21,15 +19,16 @@ Autonomous navigation and intelligent control system for an assistive robot desi
 - ROSMASTER M1
 - Raspberry Pi 5
 - LiDAR
-- RGB-D Camera
+- RGB-D Camera (Available hardware, not used for final navigation)
 - Encoder Motors
 
 ### 🧠 Software
 - ROS2
-- SLAM Toolbox
-- A*
-- DWA
-- YOLO
+- EKF and LiDAR-based initial localization
+- NavFn / Dijkstra
+- MPPI
+- LiDAR-based obstacle detection
+- Forward and inverse mecanum kinematics
 
 ### 🗺️ Navigation System
 1. Perception
@@ -41,6 +40,10 @@ Autonomous navigation and intelligent control system for an assistive robot desi
 7. Motion Execution
 
 ### 🧪 Simulation Results
+
+### Physical experiment results
+
+### Web monitoring and control dashboard
 
 ### 💰 Project Cost
 
