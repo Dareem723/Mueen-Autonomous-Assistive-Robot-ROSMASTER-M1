@@ -1,8 +1,6 @@
 # Mueen-Autonomous-Assistive-Robot-ROSMASTER-M1
 ROS 2-based autonomous assistive robot for Hajj and Umrah, featuring mecanum drive kinematics, sensor fusion, autonomous navigation, ritual tracking, and real-time web monitoring.
 
-
-# Autonomous Navigation of Assistive Robots
 ## Human Mobility Support Using ROSMASTER M1
 
 ### 📌 Overview
@@ -111,3 +109,31 @@ All motion commands pass through a safety layer before execution.
 ### Web monitoring and control dashboard
 
 ### 📚 References
+
+#### Hardware and Technical Documentation
+
+- [Yahboom ROSMASTER M1 – Official GitHub Repository](https://github.com/YahboomTechnology/ROSMASTER-M1)
+- [Yahboom ROSMASTER M1 – Configuration and Operation Guide](https://www.yahboom.net/study/ROSMASTER-M1)
+- [Yahboom ROS Motor Driver Board](https://www.yahboom.net/study/ROS-Driver-Board)
+- YDLIDAR T-MINI PLUS Datasheet
+- Raspberry Pi 5 Product Brief
+- ICM-20948 IMU Datasheet
+
+#### Software and Robotics Frameworks
+
+- [ROS 2 Humble](https://docs.ros.org/en/humble/)
+- [Navigation2 (Nav2)](https://docs.nav2.org/)
+- [Mecanum Drive Controller – ROS 2 Control](https://control.ros.org/humble/doc/ros2_controllers/mecanum_drive_controller/doc/userdoc.html)
+
+#### Research Papers
+
+- E. W. Dijkstra, "A Note on Two Problems in Connexion with Graphs," 1959. [DOI](https://doi.org/10.1007/BF01386390)
+- G. Williams, A. Aldrich, and E. A. Theodorou, "Model Predictive Path Integral Control: From Theory to Parallel Computation," 2017.
+- T. Moore and D. Stouch, "A Generalized Extended Kalman Filter Implementation for the Robot Operating System," 2016.
+
+### 🙏 Acknowledgments
+
+This project was developed as an Electrical and Computer Engineering
+capstone project at Effat University. Special acknowledgment to Yahboom Technology for the ROSMASTER M1
+platform and its technical resources, and to the ROS 2 and Nav2
+communities for their robotics frameworks and documentation.
