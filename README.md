@@ -131,8 +131,7 @@ All motion commands pass through a safety layer before execution.
 - G. Williams, A. Aldrich, and E. A. Theodorou, "Model Predictive Path Integral Control: From Theory to Parallel Computation," 2017.
 - T. Moore and D. Stouch, "A Generalized Extended Kalman Filter Implementation for the Robot Operating System," 2016.
 
-### 🙏 Acknowledgments
-
+### Acknowledgments
 This project was developed as an Electrical and Computer Engineering
 capstone project at Effat University. Special acknowledgment to Yahboom Technology for the ROSMASTER M1
 platform and its technical resources, and to the ROS 2 and Nav2
