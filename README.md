@@ -110,10 +110,4 @@ All motion commands pass through a safety layer before execution.
 
 ### Web monitoring and control dashboard
 
-### 💰 Project Cost
-
-### 👩‍💻 Team
-
 ### 📚 References
-
-### 🚀 Future Work
